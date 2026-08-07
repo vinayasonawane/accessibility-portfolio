@@ -1,30 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Accessibility Specialist portfolio — WCAG audits, remediation, inclusive design, and digital accessibility consulting.">
-  <title>Jordan Ellis | Accessibility Specialist</title>
+  <meta name="description"
+    content="Accessibility Specialist portfolio — WCAG audits, remediation, inclusive design, and digital accessibility consulting.">
+  <title>Vinaya | Accessibility Specialist</title>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/print.css" media="print">
 </head>
+
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header" role="banner">
     <div class="container header-inner">
-      <a class="logo" href="#home" aria-label="Jordan Ellis — Home">
-        <span class="logo-mark" aria-hidden="true">JE</span>
-        <span class="logo-text">Jordan Ellis</span>
+      <a class="logo" href="#home" aria-label="Vinaya — Home">
+        <span class="logo-mark"><img src="images/logo-vinaya.png" alt="Logo" /></span>
+        <div>
+          <span class="logo-text">Vinaya Tapare</span>
+          <!-- <span class="logo-subtext">Accessibility Specialist</span> -->
+        </div>
       </a>
 
-      <button
-        class="nav-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primary-navigation"
-        data-nav-toggle
-      >
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
         <span class="nav-toggle-icon" aria-hidden="true"></span>
         <span class="visually-hidden">Menu</span>
       </button>
@@ -36,8 +36,6 @@
           <li><a href="#skills">Skills</a></li>
           <li><a href="#certifications">Certifications</a></li>
           <li><a href="#case-studies">Case Studies</a></li>
-          <li><a href="#sample-reports">Sample Reports</a></li>
-          <li><a href="#resume">Resume</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -50,42 +48,26 @@
       <div class="container hero-grid">
         <div class="hero-content">
           <p class="hero-eyebrow">Accessibility Specialist</p>
-          <h1 id="home-heading">Building digital experiences everyone can use</h1>
+          <h1 id="home-heading">Building inclusive digital experiences.</h1>
           <p class="hero-lead">
-            I help organizations meet WCAG 2.2 AA standards through audits, remediation,
-            training, and inclusive design — turning compliance into meaningful access for all users.
+            Helping organizations build accessible web experiences through WCAG 2.1/2.2 audits, manual accessibility
+            testing, and practical remediation guidance.
           </p>
+          <ul class="hero-chips" aria-label="Professional highlights">
+            <li><span class="chip">CPACC Certified</span></li>
+            <li><span class="chip">DHS Trusted Tester</span></li>
+            <li><span class="chip">WCAG 2.2</span></li>
+            <li><span class="chip">Section 508</span></li>
+          </ul>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#case-studies">View case studies</a>
-            <a class="btn btn-secondary" href="#contact">Get in touch</a>
+            <a class="btn btn-primary" href="#case-studies">View Case Studies</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
           </div>
-          <dl class="hero-stats" aria-label="Professional highlights">
-            <div class="stat">
-              <dt>Audits completed</dt>
-              <dd><span class="stat-number">120+</span></dd>
-            </div>
-            <div class="stat">
-              <dt>Issues remediated</dt>
-              <dd><span class="stat-number">4,800+</span></dd>
-            </div>
-            <div class="stat">
-              <dt>Teams trained</dt>
-              <dd><span class="stat-number">35</span></dd>
-            </div>
-          </dl>
         </div>
-        <figure class="hero-visual" aria-hidden="true">
-          <div class="hero-orbit">
-            <span class="orbit-ring orbit-ring--outer"></span>
-            <span class="orbit-ring orbit-ring--inner"></span>
-            <span class="orbit-core">
-              <svg viewBox="0 0 64 64" focusable="false" aria-hidden="true">
-                <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="2"/>
-                <path d="M32 12v8M32 44v8M12 32h8M44 32h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="32" cy="32" r="6" fill="currentColor"/>
-              </svg>
-            </span>
-          </div>
+        <figure class="hero-visual">
+          <img class="hero-image" src="images/accessibility-specialist-hero-illustration.png"
+            alt="Illustration of an accessible website with keyboard and screen reader testing representing WCAG accessibility audits."
+            decoding="async">
         </figure>
       </div>
     </section>
@@ -95,34 +77,25 @@
       <div class="container">
         <header class="section-header">
           <h2 id="about-heading">About</h2>
-          <p class="section-intro">Passionate about removing barriers and embedding accessibility into every stage of the product lifecycle.</p>
+          <p class="section-intro">I'm an Accessibility Specialist with a strong front-end development background,
+            helping teams build accessible web experiences through WCAG 2.1/2.2 and Section 508 compliance. I combine
+            manual and automated accessibility testing, practical remediation guidance, and AI-assisted workflows to
+            deliver developer-friendly accessibility solutions.</p>
         </header>
 
         <div class="about-grid">
           <article class="about-card">
-            <h3>My approach</h3>
-            <p>
-              With over eight years in digital accessibility, I combine manual testing, assistive
-              technology evaluation, and developer collaboration to deliver sustainable, user-centered
-              solutions — not just checkbox compliance.
-            </p>
-          </article>
-          <article class="about-card">
-            <h3>Who I work with</h3>
-            <p>
-              Enterprise teams, government agencies, startups, and design systems groups seeking
-              WCAG 2.2 AA conformance, VPAT documentation, and long-term accessibility maturity.
-            </p>
-          </article>
-          <aside class="about-aside" aria-labelledby="about-values-heading">
-            <h3 id="about-values-heading">Core values</h3>
+            <h3>Services</h3>
             <ul class="check-list">
-              <li>Nothing about us without us — center disabled voices</li>
-              <li>Progress over perfection with measurable outcomes</li>
-              <li>Accessibility as a shared responsibility across teams</li>
-              <li>Documentation that empowers, not overwhelms</li>
+              <li>Accessibility Audits (Manual & Automated)</li>
+              <li>Keyboard Accessibility Testing</li>
+              <li>Screen Reader Testing</li>
+              <li>Mobile Accessibility Testing</li>
+              <li>Accessibility Remediation Guidance</li>
+              <li>WCAG 2.1 / 2.2 &amp; Section 508 Reviews</li>
+              <li>VPAT / ACR Documentation</li>
             </ul>
-          </aside>
+          </article>
         </div>
       </div>
     </section>
@@ -132,67 +105,74 @@
       <div class="container">
         <header class="section-header">
           <h2 id="skills-heading">Skills</h2>
-          <p class="section-intro">Technical expertise spanning evaluation, remediation, and organizational enablement.</p>
+          <p class="section-intro">Skills and technologies I use to audit, remediate, and deliver accessible digital
+            experiences.
+          </p>
         </header>
 
         <div class="skills-grid">
           <article class="skill-card">
             <h3>
               <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false"><path d="M9 11l3 3L22 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M9 11l3 3L22 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" fill="none" stroke="currentColor"
+                    stroke-width="2" />
+                </svg>
               </span>
-              Auditing &amp; Testing
+              Standards & Compliance
             </h3>
             <ul>
-              <li>WCAG 2.2 AA/AAA evaluations</li>
-              <li>Screen reader testing (NVDA, JAWS, VoiceOver)</li>
-              <li>Keyboard-only navigation audits</li>
-              <li>Mobile accessibility (iOS &amp; Android)</li>
+              <li>WCAG 2.1 / 2.2</li>
+              <li>Section 508</li>
+              <li>ADA</li>
+              <li>AODA (Ontario)</li>
+              <li>EN 301 549</li>
+              <li>European Accessibility Act (EAA)</li>
+              <li>VPAT / ACR</li>
             </ul>
           </article>
 
           <article class="skill-card">
             <h3>
               <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" />
+                </svg>
               </span>
-              Remediation
+              Technical Skills
             </h3>
             <ul>
-              <li>Semantic HTML &amp; ARIA patterns</li>
-              <li>React, Vue, and Angular fixes</li>
-              <li>Design system component audits</li>
-              <li>PDF &amp; document accessibility</li>
+              <li>Semantic HTML</li>
+              <li>WAI-ARIA</li>
+              <li>Keyboard Accessibility</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>React</li>
             </ul>
           </article>
 
           <article class="skill-card">
             <h3>
               <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2" />
+                  <path d="M3 9h18M9 21V9" fill="none" stroke="currentColor" stroke-width="2" />
+                </svg>
               </span>
-              Training &amp; Advocacy
+              Accessibility Tools
             </h3>
             <ul>
-              <li>Developer &amp; designer workshops</li>
-              <li>Accessibility champion programs</li>
-              <li>Executive briefings &amp; roadmaps</li>
-              <li>Policy &amp; procurement guidance</li>
-            </ul>
-          </article>
-
-          <article class="skill-card">
-            <h3>
-              <span class="skill-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M9 21V9" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-              </span>
-              Tools &amp; Standards
-            </h3>
-            <ul>
-              <li>axe, WAVE, Lighthouse, ANDI</li>
-              <li>Section 508 &amp; EN 301 549</li>
-              <li>VPAT / ACR authoring</li>
-              <li>CI/CD accessibility integration</li>
+              <li>NVDA</li>
+              <li>VoiceOver</li>
+              <li>TalkBack</li>
+              <li>axe DevTools</li>
+              <li>ARC Toolkit</li>
+              <li>WAVE</li>
+              <li>Lighthouse</li>
+              <li>ANDI</li>
             </ul>
           </article>
         </div>
@@ -204,7 +184,8 @@
       <div class="container">
         <header class="section-header">
           <h2 id="certifications-heading">Certifications</h2>
-          <p class="section-intro">Industry-recognized credentials validating expertise in accessibility standards and practice.</p>
+          <p class="section-intro">Professional certifications validating expertise in accessibility standards, testing
+            methodologies, and inclusive design.</p>
         </header>
 
         <ul class="cert-list">
@@ -212,24 +193,28 @@
             <div class="cert-badge" aria-hidden="true">CPACC</div>
             <div class="cert-body">
               <h3>IAAP CPACC</h3>
-              <p>Certified Professional in Accessibility Core Competencies — foundational knowledge of disability types, assistive technologies, and accessibility standards.</p>
-              <p class="cert-meta"><span class="badge badge--success">Active</span> Issued 2022 · Renewed 2025</p>
-            </div>
-          </li>
-          <li class="cert-card">
-            <div class="cert-badge" aria-hidden="true">WAS</div>
-            <div class="cert-body">
-              <h3>IAAP WAS</h3>
-              <p>Web Accessibility Specialist — advanced technical evaluation and remediation of web content against WCAG success criteria.</p>
-              <p class="cert-meta"><span class="badge badge--success">Active</span> Issued 2023</p>
+              <p>Certified Professional in Accessibility Core Competencies (CPACC), demonstrating foundational expertise
+                in disability inclusion, accessibility principles, assistive technologies, and international
+                accessibility standards.</p>
+              <p class="cert-meta"><span class="badge badge--success">Active</span> Issued 2026</p>
             </div>
           </li>
           <li class="cert-card">
             <div class="cert-badge" aria-hidden="true">DHS</div>
             <div class="cert-body">
               <h3>DHS Trusted Tester</h3>
-              <p>Section 508 conformance testing methodology for web applications, aligned with federal accessibility requirements.</p>
-              <p class="cert-meta"><span class="badge badge--success">Active</span> Issued 2021</p>
+              <p>Certified in the DHS Trusted Tester methodology for manual accessibility testing and Section 508
+                conformance evaluation of web applications.</p>
+              <p class="cert-meta"><span class="badge badge--success">Active</span> Issued 2026</p>
+            </div>
+          </li>
+          <li class="cert-card">
+            <div class="cert-badge" aria-hidden="true">AODA</div>
+            <div class="cert-body">
+              <h3>AODA</h3>
+              <p>Accessibility for Ontarians with Disabilities Act (AODA) training covering Ontario accessibility
+                requirements, inclusive customer service, and compliance principles for digital accessibility.</p>
+              <p class="cert-meta"><span class="badge badge--success">Active</span> Issued 2026</p>
             </div>
           </li>
         </ul>
@@ -241,10 +226,16 @@
       <div class="container">
         <header class="section-header">
           <h2 id="case-studies-heading">Case Studies</h2>
-          <p class="section-intro">Selected projects demonstrating measurable accessibility improvements.</p>
+          <p class="section-intro">Selected accessibility projects demonstrating audits, remediation, and measurable
+            improvements.</p>
         </header>
 
         <div class="case-studies-grid">
+          <article class="case-card">
+            Case Studies Coming Soon
+          </article>
+        </div>
+        <!-- <div class="case-studies-grid">
           <article class="case-card">
             <header>
               <p class="case-tag">E-commerce · WCAG 2.2 AA</p>
@@ -255,17 +246,28 @@
               reducing critical barriers for screen reader and keyboard users.
             </p>
             <dl class="case-metrics">
-              <div><dt>Critical issues fixed</dt><dd>47</dd></div>
-              <div><dt>Conformance level</dt><dd>AA</dd></div>
-              <div><dt>Timeline</dt><dd>14 weeks</dd></div>
+              <div>
+                <dt>Critical issues fixed</dt>
+                <dd>47</dd>
+              </div>
+              <div>
+                <dt>Conformance level</dt>
+                <dd>AA</dd>
+              </div>
+              <div>
+                <dt>Timeline</dt>
+                <dd>14 weeks</dd>
+              </div>
             </dl>
             <details class="case-details">
               <summary>Read full case study</summary>
               <div class="case-details-content">
                 <h4>Challenge</h4>
-                <p>Checkout forms lacked programmatic labels, error summaries were not announced, and focus management broke during dynamic step transitions.</p>
+                <p>Checkout forms lacked programmatic labels, error summaries were not announced, and focus management
+                  broke during dynamic step transitions.</p>
                 <h4>Solution</h4>
-                <p>Implemented accessible form patterns, live region announcements, focus traps with escape handling, and automated regression tests in CI.</p>
+                <p>Implemented accessible form patterns, live region announcements, focus traps with escape handling,
+                  and automated regression tests in CI.</p>
                 <h4>Outcome</h4>
                 <p>Support tickets related to checkout accessibility dropped 68% within one quarter post-launch.</p>
               </div>
@@ -282,17 +284,28 @@
               delivering VPAT documentation and Trusted Tester validation.
             </p>
             <dl class="case-metrics">
-              <div><dt>Pages audited</dt><dd>320</dd></div>
-              <div><dt>Teams trained</dt><dd>4</dd></div>
-              <div><dt>Timeline</dt><dd>6 months</dd></div>
+              <div>
+                <dt>Pages audited</dt>
+                <dd>320</dd>
+              </div>
+              <div>
+                <dt>Teams trained</dt>
+                <dd>4</dd>
+              </div>
+              <div>
+                <dt>Timeline</dt>
+                <dd>6 months</dd>
+              </div>
             </dl>
             <details class="case-details">
               <summary>Read full case study</summary>
               <div class="case-details-content">
                 <h4>Challenge</h4>
-                <p>Legacy PDFs, inconsistent heading structure, and non-descriptive link text blocked equitable access to essential services.</p>
+                <p>Legacy PDFs, inconsistent heading structure, and non-descriptive link text blocked equitable access
+                  to essential services.</p>
                 <h4>Solution</h4>
-                <p>Created component-level accessibility specs, remediated document library, and established a release gate requiring accessibility sign-off.</p>
+                <p>Created component-level accessibility specs, remediated document library, and established a release
+                  gate requiring accessibility sign-off.</p>
                 <h4>Outcome</h4>
                 <p>Achieved Section 508 conformance with zero critical findings in final independent validation.</p>
               </div>
@@ -309,233 +322,35 @@
               establishing accessible defaults and documentation.
             </p>
             <dl class="case-metrics">
-              <div><dt>Components updated</dt><dd>42</dd></div>
-              <div><dt>Adoption rate</dt><dd>95%</dd></div>
-              <div><dt>Timeline</dt><dd>5 months</dd></div>
+              <div>
+                <dt>Components updated</dt>
+                <dd>42</dd>
+              </div>
+              <div>
+                <dt>Adoption rate</dt>
+                <dd>95%</dd>
+              </div>
+              <div>
+                <dt>Timeline</dt>
+                <dd>5 months</dd>
+              </div>
             </dl>
             <details class="case-details">
               <summary>Read full case study</summary>
               <div class="case-details-content">
                 <h4>Challenge</h4>
-                <p>Custom widgets duplicated ARIA incorrectly, color contrast failed in dark mode, and keyboard support was inconsistent.</p>
+                <p>Custom widgets duplicated ARIA incorrectly, color contrast failed in dark mode, and keyboard support
+                  was inconsistent.</p>
                 <h4>Solution</h4>
-                <p>Authored WAI-ARIA Authoring Practices-aligned patterns, added Storybook a11y tests, and published usage guidelines for each component.</p>
+                <p>Authored WAI-ARIA Authoring Practices-aligned patterns, added Storybook a11y tests, and published
+                  usage guidelines for each component.</p>
                 <h4>Outcome</h4>
-                <p>New product features passed automated scans on first release, cutting remediation cycles by an estimated 40%.</p>
+                <p>New product features passed automated scans on first release, cutting remediation cycles by an
+                  estimated 40%.</p>
               </div>
             </details>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sample Reports -->
-    <section id="sample-reports" class="section section--alt" aria-labelledby="sample-reports-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="sample-reports-heading">Sample Reports</h2>
-          <p class="section-intro">Redacted excerpts illustrating audit structure, severity ratings, and remediation guidance.</p>
-        </header>
-
-        <div class="reports-layout">
-          <nav class="reports-nav" aria-label="Sample report sections">
-            <ul>
-              <li><a href="#report-executive-summary">Executive summary</a></li>
-              <li><a href="#report-methodology">Methodology</a></li>
-              <li><a href="#report-findings">Findings sample</a></li>
-              <li><a href="#report-recommendations">Recommendations</a></li>
-            </ul>
-          </nav>
-
-          <article class="report-document" aria-labelledby="report-title">
-            <header class="report-header">
-              <h3 id="report-title">Accessibility Audit Report — Sample Excerpt</h3>
-              <p class="report-meta">Client: Redacted Corp · Standard: WCAG 2.2 Level AA · Date: March 2026</p>
-            </header>
-
-            <section id="report-executive-summary" aria-labelledby="report-exec-heading">
-              <h4 id="report-exec-heading">Executive summary</h4>
-              <p>
-                This audit evaluated 18 representative pages across the customer portal against WCAG 2.2
-                Level AA success criteria. Testing included automated scans, manual review, keyboard-only
-                navigation, and screen reader testing with NVDA and VoiceOver.
-              </p>
-              <table class="data-table">
-                <caption>Severity breakdown of identified issues</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Severity</th>
-                    <th scope="col">Count</th>
-                    <th scope="col">WCAG level</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><span class="severity severity--critical">Critical</span></td>
-                    <td>8</td>
-                    <td>A / AA</td>
-                  </tr>
-                  <tr>
-                    <td><span class="severity severity--serious">Serious</span></td>
-                    <td>23</td>
-                    <td>A / AA</td>
-                  </tr>
-                  <tr>
-                    <td><span class="severity severity--moderate">Moderate</span></td>
-                    <td>41</td>
-                    <td>AA / AAA</td>
-                  </tr>
-                  <tr>
-                    <td><span class="severity severity--minor">Minor</span></td>
-                    <td>17</td>
-                    <td>Best practice</td>
-                  </tr>
-                </tbody>
-              </table>
-            </section>
-
-            <section id="report-methodology" aria-labelledby="report-method-heading">
-              <h4 id="report-method-heading">Methodology</h4>
-              <ol class="numbered-list">
-                <li>Automated testing with axe-core and WAVE on all audited URLs</li>
-                <li>Manual inspection of structure, semantics, and visible focus</li>
-                <li>Keyboard-only traversal of all interactive elements</li>
-                <li>Screen reader verification of dynamic content and forms</li>
-                <li>Color contrast analysis at 200% zoom and in high-contrast mode</li>
-              </ol>
-            </section>
-
-            <section id="report-findings" aria-labelledby="report-findings-heading">
-              <h4 id="report-findings-heading">Findings sample</h4>
-
-              <article class="finding-card">
-                <header>
-                  <span class="severity severity--critical">Critical</span>
-                  <h5>Missing form labels on account settings</h5>
-                </header>
-                <dl class="finding-meta">
-                  <div><dt>WCAG</dt><dd>1.3.1 Info and Relationships, 4.1.2 Name, Role, Value</dd></div>
-                  <div><dt>Location</dt><dd>/account/settings — Email and phone fields</dd></div>
-                </dl>
-                <p><strong>Issue:</strong> Input fields rely on placeholder text alone; no associated <code>&lt;label&gt;</code> or <code>aria-label</code>.</p>
-                <p><strong>Impact:</strong> Screen reader users cannot identify field purpose; voice control users cannot target fields by name.</p>
-                <p><strong>Recommendation:</strong> Add visible, programmatically associated labels for all form controls.</p>
-              </article>
-
-              <article class="finding-card">
-                <header>
-                  <span class="severity severity--serious">Serious</span>
-                  <h5>Insufficient color contrast on secondary buttons</h5>
-                </header>
-                <dl class="finding-meta">
-                  <div><dt>WCAG</dt><dd>1.4.3 Contrast (Minimum)</dd></div>
-                  <div><dt>Location</dt><dd>Global — .btn-secondary component</dd></div>
-                </dl>
-                <p><strong>Issue:</strong> Text color #6B7280 on #F3F4F6 background yields 3.2:1 contrast ratio.</p>
-                <p><strong>Impact:</strong> Low-vision users may be unable to read button labels.</p>
-                <p><strong>Recommendation:</strong> Darken text to #374151 (minimum 4.5:1) or increase background contrast.</p>
-              </article>
-            </section>
-
-            <section id="report-recommendations" aria-labelledby="report-rec-heading">
-              <h4 id="report-rec-heading">Recommendations</h4>
-              <ul class="check-list">
-                <li>Prioritize critical form and navigation issues in Sprint 1</li>
-                <li>Integrate axe-core into pull request checks</li>
-                <li>Schedule quarterly manual audits with assistive technology</li>
-                <li>Provide role-based training for design, development, and QA</li>
-              </ul>
-            </section>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Resume -->
-    <section id="resume" class="section" aria-labelledby="resume-heading">
-      <div class="container">
-        <header class="section-header section-header--row">
-          <div>
-            <h2 id="resume-heading">Resume</h2>
-            <p class="section-intro">Professional experience in accessibility consulting and engineering.</p>
-          </div>
-          <button type="button" class="btn btn-secondary" onclick="window.print()">Print resume</button>
-        </header>
-
-        <article class="resume-document" aria-label="Jordan Ellis resume">
-          <header class="resume-header">
-            <h3>Jordan Ellis</h3>
-            <p>Accessibility Specialist · CPACC, WAS</p>
-            <address>
-              <a href="mailto:jordan.ellis@email.com">jordan.ellis@email.com</a> ·
-              <a href="tel:+15551234567">(555) 123-4567</a> ·
-              Portland, OR
-            </address>
-          </header>
-
-          <section aria-labelledby="resume-summary-heading">
-            <h4 id="resume-summary-heading">Professional summary</h4>
-            <p>
-              Accessibility specialist with 8+ years helping organizations achieve and maintain
-              WCAG 2.2 AA conformance. Expert in manual auditing, assistive technology testing,
-              developer remediation, and building accessibility programs that scale.
-            </p>
-          </section>
-
-          <section aria-labelledby="resume-experience-heading">
-            <h4 id="resume-experience-heading">Experience</h4>
-
-            <article class="resume-entry">
-              <header>
-                <h5>Senior Accessibility Consultant</h5>
-                <p class="resume-meta">Inclusive Digital Partners · 2022 – Present</p>
-              </header>
-              <ul>
-                <li>Lead WCAG 2.2 audits for enterprise clients across finance, healthcare, and public sector</li>
-                <li>Develop remediation playbooks reducing average fix time by 35%</li>
-                <li>Deliver CPACC-aligned training to cross-functional teams of 50+ participants</li>
-              </ul>
-            </article>
-
-            <article class="resume-entry">
-              <header>
-                <h5>Accessibility Engineer</h5>
-                <p class="resume-meta">TechForward Inc. · 2019 – 2022</p>
-              </header>
-              <ul>
-                <li>Embedded accessibility into CI/CD with automated and manual test gates</li>
-                <li>Remediated 2,000+ issues across React component library</li>
-                <li>Authored internal ARIA pattern library adopted by 8 product squads</li>
-              </ul>
-            </article>
-
-            <article class="resume-entry">
-              <header>
-                <h5>QA Analyst — Accessibility Focus</h5>
-                <p class="resume-meta">ClearPath Software · 2017 – 2019</p>
-              </header>
-              <ul>
-                <li>Conducted Section 508 testing for government contract deliverables</li>
-                <li>Created keyboard and screen reader test scripts for regression suites</li>
-              </ul>
-            </article>
-          </section>
-
-          <section aria-labelledby="resume-education-heading">
-            <h4 id="resume-education-heading">Education</h4>
-            <article class="resume-entry">
-              <header>
-                <h5>B.S. Human-Computer Interaction</h5>
-                <p class="resume-meta">University of Washington · 2017</p>
-              </header>
-            </article>
-          </section>
-
-          <section aria-labelledby="resume-skills-heading">
-            <h4 id="resume-skills-heading">Technical skills</h4>
-            <p>HTML, CSS, JavaScript, React, ARIA, axe-core, NVDA, JAWS, VoiceOver, VPAT, Section 508, EN 301 549</p>
-          </section>
-        </article>
+        </div> -->
       </div>
     </section>
 
@@ -543,30 +358,23 @@
     <section id="contact" class="section section--alt" aria-labelledby="contact-heading">
       <div class="container">
         <header class="section-header">
-          <h2 id="contact-heading">Contact</h2>
-          <p class="section-intro">Ready to improve accessibility? Send a message — I respond within two business days.</p>
+          <h2 id="contact-heading">Let's Connect</h2>
+          <p class="section-intro">I'm open to full-time, contract, and freelance accessibility opportunities. Feel free
+            to reach out to discuss accessibility audits, remediation, or potential collaborations.
+          </p>
         </header>
 
         <div class="contact-grid">
           <form class="contact-form" action="#" method="post" novalidate>
             <div class="form-group">
-              <label for="contact-name">Full name <span class="required-indicator" aria-hidden="true">*</span></label>
+              <label for="contact-name">Name <span class="required-indicator" aria-hidden="true">*</span></label>
               <input type="text" id="contact-name" name="name" autocomplete="name" required aria-required="true">
             </div>
 
             <div class="form-group">
-              <label for="contact-email">Email address <span class="required-indicator" aria-hidden="true">*</span></label>
+              <label for="contact-email">Email address <span class="required-indicator"
+                  aria-hidden="true">*</span></label>
               <input type="email" id="contact-email" name="email" autocomplete="email" required aria-required="true">
-            </div>
-
-            <div class="form-group">
-              <label for="contact-subject">Subject</label>
-              <select id="contact-subject" name="subject">
-                <option value="audit">Accessibility audit</option>
-                <option value="remediation">Remediation support</option>
-                <option value="training">Training &amp; workshops</option>
-                <option value="other">Other inquiry</option>
-              </select>
             </div>
 
             <div class="form-group">
@@ -574,47 +382,38 @@
               <textarea id="contact-message" name="message" rows="5" required aria-required="true"></textarea>
             </div>
 
-            <fieldset class="form-group">
-              <legend>Preferred contact method</legend>
-              <div class="radio-group">
-                <label class="radio-label">
-                  <input type="radio" name="contact-method" value="email" checked>
-                  Email
-                </label>
-                <label class="radio-label">
-                  <input type="radio" name="contact-method" value="phone">
-                  Phone
-                </label>
-              </div>
-            </fieldset>
-
             <button type="submit" class="btn btn-primary">Send message</button>
           </form>
 
           <aside class="contact-aside" aria-labelledby="contact-info-heading">
-            <h3 id="contact-info-heading">Direct contact</h3>
+            <h3 id="contact-info-heading">Get in Touch
+            </h3>
             <ul class="contact-list">
               <li>
                 <span class="contact-label">Email</span>
-                <a href="mailto:jordan.ellis@email.com">jordan.ellis@email.com</a>
+                <a href="mailto:vinayatapare@gmail.com">vinayatapare@gmail.com</a>
               </li>
               <li>
                 <span class="contact-label">Phone</span>
-                <a href="tel:+15551234567">(555) 123-4567</a>
+                <a href="tel:+15551234567">(+91) 9370472849</a>
               </li>
               <li>
                 <span class="contact-label">LinkedIn</span>
-                <a href="https://linkedin.com" rel="noopener noreferrer">linkedin.com/in/jordanellis</a>
+                <a href="https://www.linkedin.com/in/vinayasonawane/" rel="noopener noreferrer"
+                  target="_blank">linkedin.com/in/vinayasonawane</a>
               </li>
               <li>
                 <span class="contact-label">Location</span>
-                <span>Portland, OR · Remote worldwide</span>
+                <span>Pune, India</span>
               </li>
+              <li>
+                <span class="contact-label">Availability</span>
+                <span>Full-time • Contract • Freelance</span>
+              </li>
+              <p class="contact-note">
+                Response time: Within 24 hours.
+              </p>
             </ul>
-
-            <p class="contact-note">
-              <strong>Note:</strong> Required fields are marked with an asterisk (<span aria-hidden="true">*</span><span class="visually-hidden">required</span>).
-            </p>
           </aside>
         </div>
       </div>
@@ -623,12 +422,11 @@
 
   <footer class="site-footer" role="contentinfo">
     <div class="container footer-inner">
-      <p>&copy; <time datetime="2026">2026</time> Jordan Ellis. All rights reserved.</p>
+      <p>&copy; <time datetime="2026">2026</time> Vinaya. All rights reserved.</p>
       <p>This site conforms to <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2 Level AA.</p>
       <nav aria-label="Footer">
         <ul class="footer-nav">
           <li><a href="#home">Back to top</a></li>
-          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -636,4 +434,5 @@
 
   <script src="js/main.js" defer></script>
 </body>
+
 </html>
