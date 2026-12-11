@@ -58,20 +58,31 @@
     });
   }
 
-  /* Contact form — prevent default submit for demo */
-  const contactForm = document.querySelector('.contact-form');
-  if (contactForm) {
-    contactForm.addEventListener('submit', function (event) {
-      event.preventDefault();
-      const status = document.getElementById('form-status');
-      if (!status) {
-        const liveRegion = document.createElement('p');
-        liveRegion.id = 'form-status';
-        liveRegion.setAttribute('role', 'status');
-        liveRegion.className = 'form-status';
-        liveRegion.textContent = 'Thank you! Your message has been received. (Demo — no data sent.)';
-        contactForm.appendChild(liveRegion);
-      }
+  /* Reveal cards when scroll-triggered CSS animations are unavailable */
+  const revealTargets = document.querySelectorAll(
+    '.section-header, .about-card, .skill-card, .cert-card, .case-card'
+  );
+
+  if (
+    revealTargets.length &&
+    'IntersectionObserver' in window &&
+    !CSS.supports('animation-timeline', 'view()')
+  ) {
+    const revealObserver = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    revealTargets.forEach(function (target) {
+      revealObserver.observe(target);
     });
   }
+
 })();
